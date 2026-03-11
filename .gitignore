@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Виртуальное окружение
+venv/
+ENV/
+env/
+
+# База данных
+*.db
+
+# Среда разработки
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Секретные файлы
+.env
+.env.local
+
+# Логи
+*.log
